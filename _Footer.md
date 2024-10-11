@@ -1,4 +1,4 @@
-We are going to design the (v)linder app.
+We are going to design the v(l)inder app.
 
 
 Persona
